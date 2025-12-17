@@ -7,7 +7,7 @@
 
 ## Clone and Prepare
 ```bash
-git clone [<repo-url>](https://github.com/dion315/exfiliator.git)
+git clone [https://github.com/dion315/exfiliator.git]
 cd exfiliator
 
 ## Running the Server
